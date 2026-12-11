@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#0d0c0c">
-  <title>Musiteca 3.6 · La biblioteca de Vlad</title>
+  <title>Musiteca 3.7 · La biblioteca de Vlad</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
   <style>:root{color-scheme:dark;--bg:#151615;--panel:#20221f;--line:#41453c;--gold:#ddbf85;--muted:#b5baad;--text:#f0f0e9}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}header,main{max-width:1180px;margin:auto;padding:24px}header{padding-top:32px;border-bottom:1px solid var(--line)}h1{font-size:clamp(28px,6vw,42px);letter-spacing:4px;line-height:1.2;color:var(--gold);margin:5px 0}h1 span{font-size:14px;letter-spacing:0;vertical-align:middle;border:1px solid var(--line);padding:5px;border-radius:6px}h2{margin:0 0 12px}h3{line-height:1.3}p{margin:10px 0}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--muted);margin:0}.intro{font-size:18px}.local-note,small,.meta{color:var(--muted);font-size:13px}.toolbar,.resultbar,.pagination{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}button,input,select,textarea{font:inherit;color:inherit;background:#282c26;border:1px solid #59604f;border-radius:8px;padding:10px;max-width:100%;min-height:44px}button{cursor:pointer;line-height:1.3}button:hover{border-color:var(--gold);background:#353a30}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--gold);color:#181a16;border-color:var(--gold);font-weight:650}button.danger{color:#ffc1b9}a{color:var(--gold)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted);min-width:0}label input,label select,label textarea{width:100%;font-size:15px;color:var(--text)}input[type=checkbox]{width:20px;min-height:20px;accent-color:var(--gold)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats>div{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:10px}.stats b{display:block;font-size:30px;color:var(--gold)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}summary{cursor:pointer;color:var(--gold);min-height:30px}details p{max-width:80ch}.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.search{grid-column:1/-1}.advanced{grid-column:1/-1}.advanced .filters{padding-top:12px}.filters>button{align-self:end}.resultbar{justify-content:space-between}.resultbar label{display:flex;flex-direction:row;align-items:center;gap:8px}.resultbar input{flex:none}#notice{color:var(--gold);min-height:24px;overflow-wrap:anywhere}.error{color:#ffc1b9!important}#cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.disc{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:12px;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:8px}.art{aspect-ratio:1;background:radial-gradient(circle,#383d32 0,#22251f 55%,#181a16 56%);display:grid;place-items:center;border-radius:6px;overflow:hidden;color:#9e8b63;font-size:54px;position:relative}.art img{width:100%;height:100%;object-fit:contain}.disc h3,.disc p{margin:0}.band-button{padding:0;border:0;background:none;min-height:44px;font-weight:700;font-size:16px;color:var(--gold);text-align:left}.disc .album{font-size:15px;line-height:1.35}.badge{font-size:12px;color:#d0c6ab}.ownership{font-size:13px;color:#c8d8b3}.actions{display:flex;gap:6px;margin-top:auto;padding-top:5px}.actions button{flex:1;font-size:13px;padding:8px}.pagination{justify-content:center;padding:20px 0}dialog{background:var(--panel);color:var(--text);border:1px solid #777f6b;border-radius:12px;width:min(94vw,660px);max-height:90vh;padding:22px;overflow:auto}dialog::backdrop{background:#000b}dialog label{margin:12px 0}dialog textarea{min-height:85px}dialog .candidate{border:1px solid var(--line);padding:14px;border-radius:8px;margin:12px 0}dialog .candidate img{width:130px;max-width:100%;display:block;margin:10px 0}#breakdown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}#breakdown section{min-width:0}#breakdown p{font-size:13px;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:5px 0}.empty{grid-column:1/-1;padding:28px 0;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}@media(max-width:850px){#cards{grid-template-columns:repeat(3,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){header,main{padding:16px}header{padding-top:24px}#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.disc{padding:9px}.disc h3{font-size:15px}.stats{gap:8px}.stats>div{padding:12px 8px}.stats b{font-size:26px}.stats small{font-size:11px}.toolbar{gap:8px}.toolbar>button{flex:1;min-width:130px;font-size:14px}.panel{padding:12px}.filters{gap:9px}.actions{flex-direction:column}.actions button{width:100%}#breakdown{grid-template-columns:1fr}.meta{font-size:12px}.resultbar{align-items:flex-start;gap:12px}dialog{padding:16px}}
 :root label{font-size:14px}
@@ -81,6 +81,41 @@ header>div,main,.disc,.disc-info{min-width:0}
 #fields label[data-field=a],#fields label[data-field=t],#fields label[data-field=n],#fields label[data-field=c],#fields>label:last-child,#fields>p{grid-column:1/-1}
 .sleeve>div{min-width:0}
 .sleeve dd{min-width:0}
+#sheet,#music-editor{width:min(94vw,900px)}
+.sheet-heading{font-size:28px;line-height:1.2;overflow-wrap:anywhere;margin:0 0 18px}
+.sheet-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:20px}
+.sheet-tabs button{min-width:0;font-size:14px}
+.sheet-tabs [aria-selected=true]{background:var(--blood);border-color:var(--blood);color:#fff}
+.sheet-panel{outline-offset:4px;min-width:0}
+.sheet-panel h3{font-size:20px;margin:20px 0 10px}
+.sheet-panel .sleeve h2{margin:0;font-size:32px}
+.long-text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px;line-height:1.65}
+.detail-empty,.detail-note,.review-by{color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+.detail-note{border-left:3px solid var(--blood);padding:10px 14px;background:var(--field)}
+.source-links{display:flex;gap:8px 18px;flex-wrap:wrap;margin:16px 0;font-size:14px}
+.source-links a,.track-body>a{overflow-wrap:anywhere;min-height:32px;display:inline-block}
+.album-tracks{list-style:none;padding:0;margin:15px 0}
+.album-tracks>li{border:1px solid var(--line);margin:10px 0;padding:12px 16px;border-radius:3px}
+.album-tracks summary{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+.track-body>a{margin-right:18px}
+.track-body h3{font-size:16px}
+.track-body .long-text{font-size:16px}
+#music-fields{display:grid;gap:18px}
+#music-fields fieldset{border:1px solid var(--line);padding:16px;min-width:0;margin:0}
+#music-fields legend{padding:0 8px;color:var(--gold);font-size:20px;font-weight:600}
+#music-fields label{font-size:14px}
+#music-fields input,#music-fields textarea{font-size:16px}
+#music-fields textarea{min-height:110px;resize:vertical}
+.track-editor{margin:12px 0;padding:12px;background:var(--field);border:1px solid var(--line);min-width:0}
+.track-editor summary{font-size:16px;overflow-wrap:anywhere}
+.track-edit-fields{display:grid;gap:10px;min-width:0}
+.track-edit-fields>label{margin:0}
+.track-edit-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.track-edit-actions button{font-size:14px}
+#music-editor .toolbar{position:sticky;bottom:-22px;padding:14px 0;margin-bottom:0;background:var(--panel);border-top:1px solid var(--line)}
+#music-status:empty{display:none}
+#music-status{color:var(--gold);overflow-wrap:anywhere}
+#music-import-preview{max-height:45vh;overflow:auto;font-size:14px}
 @media(max-width:550px){
  header{grid-template-columns:60px minmax(0,1fr);gap:8px 14px}
  .intro{grid-column:2;font-size:16px}
@@ -104,19 +139,22 @@ header>div,main,.disc,.disc-info{min-width:0}
  .sleeve{grid-template-columns:minmax(0,1fr)}
  .sleeve .art{width:min(100%,340px);justify-self:center}
  .sleeve dl{grid-template-columns:minmax(0,auto) minmax(0,1fr)}
+ .sheet-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #music-fields fieldset{padding:10px}
+ #music-editor .toolbar{bottom:-16px}
 }
 </style>
 </head>
 <body>
 <a class="skip-link" href="#catalog">Ir a los discos</a>
 <header>
-  <div><p class="eyebrow">La biblioteca de Vlad</p><h1>Musiteca <span>3.6</span></h1></div>
+  <div><p class="eyebrow">La biblioteca de Vlad</p><h1>Musiteca <span>3.7</span></h1></div>
   <p class="intro">Tu colección, edición por edición.</p>
   <p class="local-note">Inventario en este navegador · Sin cuenta adicional ni servicios de pago</p>
 </header>
 <main id="catalog">
   <div class="stats" id="stats" aria-label="Resumen de la colección"></div>
-  <div class="toolbar"><button id="add" class="primary">+ Añadir disco</button><button id="export">Exportar respaldo</button><button id="import">Restaurar respaldo</button><button id="recovery">Copia anterior</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+  <div class="toolbar"><button id="add" class="primary">+ Añadir disco</button><button id="export">Exportar respaldo</button><button id="import">Restaurar respaldo</button><button id="recovery">Copia anterior</button><button id="music-import">Importar fichas musicales</button><input type="file" id="music-file" accept=".json,application/json" hidden><input type="file" id="file" accept=".json,application/json" hidden></div>
   <details class="panel" id="help"><summary>Respaldos y acceso desde otro dispositivo</summary>
     <p>El inventario se guarda en este navegador. Para llevarlo al teléfono o al computador, exporta un respaldo y restáuralo allí. Google Sites y GitHub Pages no sincronizan los datos locales.</p>
     <p>Antes de reemplazar la biblioteca se conserva una copia local anterior. El respaldo descargado incluye las fotos propias; guárdalo en una carpeta privada de Drive. Conserva varias versiones para recuperar cambios anteriores.</p>
@@ -131,7 +169,7 @@ header>div,main,.disc,.disc-info{min-width:0}
     <details class="advanced"><summary>Más filtros y orden</summary><div class="filters">
       <label>Subgénero<select id="sub"></select></label><label>País del artista<select id="country"></select></label>
       <label>Década<select id="decade"></select></label><label>Revisión<select id="review"></select></label>
-      <label>Datos pendientes<select id="missing"><option value="">Todos</option><option value="c">Sin portada</option><option value="g">Sin género</option><option value="sub">Sin subgénero</option><option value="p">Sin país</option><option value="y">Sin año original</option></select></label>
+      <label>Datos pendientes<select id="missing"><option value="">Todos</option><option value="c">Sin portada</option><option value="g">Sin género</option><option value="sub">Sin subgénero</option><option value="p">Sin país</option><option value="y">Sin año original</option><option value="lineup">Sin alineación</option><option value="albumTracks">Sin canciones</option><option value="albumReview">Sin reseña</option></select></label>
       <label>Orden<select id="sort"><option value="artist">Banda y álbum</option><option value="title">Álbum</option><option value="year">Año: antiguos primero</option><option value="newest">Año: recientes primero</option></select></label>
     </div></details>
     <button id="reset">Limpiar filtros</button>
@@ -147,8 +185,10 @@ header>div,main,.disc,.disc-info{min-width:0}
 <dialog id="dlg" aria-labelledby="edit-title"><form id="edit"><h2 id="edit-title">Ficha del disco</h2><div id="fields"></div><p id="edit-status" role="status"></p><div class="toolbar"><button type="submit" class="primary">Guardar</button><button type="button" id="cancel">Cancelar</button><button type="button" id="del" class="danger">Eliminar</button></div></form></dialog>
 <dialog id="lookup" aria-labelledby="lookup-title"><h2 id="lookup-title">Consultar ficha</h2><p id="lookup-status" role="status"></p><div id="lookup-results"></div><button id="lookup-close">Cerrar</button></dialog>
 <dialog id="restore" aria-labelledby="restore-title"><h2 id="restore-title">Revisar respaldo</h2><p id="restore-details"></p><p>Reemplazará los datos de este navegador. No se eliminarán ni combinarán posibles duplicados.</p><div class="toolbar"><button id="restore-confirm" class="primary">Restaurar estos registros</button><button id="restore-cancel">Cancelar</button></div></dialog>
-<dialog id="sheet" aria-labelledby="sheet-title"><h2 id="sheet-title" class="sr-only">Carátula del disco</h2><div id="sheet-body"></div></dialog>
-<footer>Musiteca 3.6 · Conserva tus respaldos · Las ediciones y la posesión las confirmas tú</footer>
+<dialog id="sheet" aria-labelledby="sheet-title"><h2 id="sheet-title" class="sheet-heading">Ficha musical</h2><div id="sheet-body"></div></dialog>
+<dialog id="music-editor" aria-labelledby="music-editor-title"><form id="music-form"><p class="eyebrow">CONTENIDO MUSICAL</p><h2 id="music-editor-title"></h2><div id="music-fields"></div><p id="music-status" role="status" aria-live="polite"></p><div class="toolbar"><button type="submit" class="primary">Guardar contenido</button><button type="button" id="music-cancel">Cancelar</button></div></form></dialog>
+<dialog id="music-import-dialog" aria-labelledby="music-import-title"><h2 id="music-import-title">Revisar fichas musicales</h2><p id="music-import-status" role="status"></p><div id="music-import-preview"></div><div class="toolbar"><button id="music-import-confirm" class="primary">Añadir estos complementos</button><button id="music-import-cancel">Cancelar</button></div></dialog>
+<footer>Musiteca 3.7 · Conserva tus respaldos · Las ediciones y la posesión las confirmas tú</footer>
 <script>'use strict';
 const STORAGE_KEY = 'musiteca32';
 const PREVIOUS_KEY = 'musiteca35-previous';
@@ -173,6 +213,7 @@ function validateBackup(input) {
       throw Error('Registro ' + (index + 1) + ': faltan artista o álbum.');
     if (Object.entries(record).some(([key, value]) => ['__proto__', 'constructor', 'prototype'].includes(key) || typeof value !== 'string'))
       throw Error('Registro ' + (index + 1) + ': contiene campos incompatibles.');
+    validateMusicalDetails(record);
     return { ...record };
   });
 }
@@ -181,7 +222,7 @@ function filterRecords(data, filters = {}) {
   const groups = new Map();
   for (const d of data) groups.set(albumKey(d), (groups.get(albumKey(d)) || 0) + 1);
   return data.map((d, i) => ({ d, i })).filter(({ d }) => {
-    const searchable = norm(['a', 't', 's', 'e', 'f', 'h', 'n', 'g', 'sub', 'p', 'y', 'review'].map(k => d[k] || '').join(' '));
+    const searchable = norm(['a', 't', 's', 'e', 'f', 'h', 'n', 'g', 'sub', 'p', 'y', 'review', 'lineup', 'production', 'albumReview'].map(k => d[k] || '').join(' ')+' '+parseAlbumTracks(d.albumTracks).map(t=>t.title+' '+(t.meaning||'')).join(' '));
     return words.every(word => searchable.includes(word)) &&
       ['a', 'f', 'h', 'g', 'sub', 'p', 'review'].every(k => !filters[k] || (k==='a' ? norm(d[k])===norm(filters[k]) : (d[k] || (k==='h' ? 'Sin confirmar' : 'Sin datos')) === filters[k])) &&
       (!filters.decade || decadeOf(d) === filters.decade) &&
@@ -217,6 +258,47 @@ function safeCover(url = '') {
 }
 const COUNTRIES = new Intl.DisplayNames(['es'], { type: 'region' });
 function countryName(code) { try { return code ? COUNTRIES.of(code) : ''; } catch { return code || ''; } }
+
+const MUSICAL_FIELDS = ['lineup','production','creditsSources','albumTracks','tracksSources','tracksNote','albumReview','albumReviewBy','albumReviewSources'];
+function safeSource(url = '') {
+  try { const u=new URL(url); return u.protocol==='https:'&&!u.username&&!u.password; } catch { return false; }
+}
+function parseAlbumTracks(raw = '') {
+  if(!raw)return [];
+  let tracks;try{tracks=JSON.parse(raw);}catch{throw Error('El listado de canciones no es válido.');}
+  if(!Array.isArray(tracks))throw Error('El listado de canciones debe ser una lista.');
+  return tracks.map((track,index)=>{
+    if(!track||Array.isArray(track)||typeof track!=='object'||typeof track.title!=='string'||!track.title.trim()||Object.entries(track).some(([k,v])=>['__proto__','constructor','prototype'].includes(k)||typeof v!=='string'))throw Error('Canción '+(index+1)+': falta el título o hay datos incompatibles.');
+    for(const key of ['lyricsUrl','sourceUrl'])if(track[key]&&!safeSource(track[key]))throw Error('Canción '+(index+1)+': usa enlaces HTTPS válidos.');
+    return {...track};
+  });
+}
+function validateMusicalDetails(record) {
+  parseAlbumTracks(record.albumTracks);
+  for(const key of ['creditsSources','tracksSources','albumReviewSources'])for(const url of (record[key]||'').split('\n').map(x=>x.trim()).filter(Boolean))if(!safeSource(url))throw Error('Las fuentes deben ser enlaces HTTPS, uno por línea.');
+}
+function mergeMusicalDetails(records,bundle) {
+  if(bundle?.app!=='MusitecaComplementos'||!Array.isArray(bundle.records))throw Error('Selecciona un archivo de fichas musicales de Musiteca, no un respaldo de inventario.');
+  const patches=bundle.records.map(p=>{
+    if(!p||typeof p!=='object'||Array.isArray(p)||typeof p.a!=='string'||!p.a.trim()||typeof p.t!=='string'||!p.t.trim()||Object.entries(p).some(([k,v])=>!['a','t','f','e','s',...MUSICAL_FIELDS].includes(k)||typeof v!=='string'))throw Error('El complemento contiene campos incompatibles.');
+    validateMusicalDetails(p);return p;
+  });
+  const next=records.slice(),changed=new Set(),unmatched=[],ambiguous=[];let addedFields=0,skippedSections=0;
+  const sections=[['lineup','production','creditsSources'],['albumTracks','tracksSources','tracksNote'],['albumReview','albumReviewBy','albumReviewSources']];
+  for(const patch of patches){
+    const matches=records.map((d,i)=>({d,i})).filter(({d})=>albumKey(d)===albumKey(patch)&&['f','e','s'].every(k=>!(k in patch)||(d[k]||'')===patch[k]));
+    const label=patch.a+' · '+patch.t;
+    if(!matches.length){unmatched.push(label);continue;}
+    if(matches.length>1){ambiguous.push(label);continue;}
+    const i=matches[0].i;let updated=next[i];
+    for(const keys of sections){
+      if(keys.some(k=>patch[k]&&updated[k]&&patch[k]!==updated[k])){skippedSections++;continue;}
+      for(const k of keys)if(patch[k]&&!updated[k]){updated={...updated,[k]:patch[k]};addedFields++;changed.add(i);}
+    }
+    next[i]=updated;
+  }
+  return {records:next,changedRecords:changed.size,addedFields,unmatched,ambiguous,skippedSections};
+}
 
 function coverImageCandidates(result) {
   const images=(result?.images||[]).filter(i=>(i.front||(i.types||[]).includes('Front'))&&i.approved!==false);
@@ -304,14 +386,114 @@ function renderChips(){
   $('chips').replaceChildren(...['',...genres].map(g=>{const b=button(g||'Todo',()=>{$('genre').value=g;page=0;render();[...$('chips').children].find(c=>c.dataset.value===g)?.focus();});b.dataset.value=g;b.dataset.genre=genreSlug(g);b.setAttribute('aria-pressed',String(current===g));return b;}));
 }
 function missingCover(art){art.replaceChildren(node('span','Sin carátula','missing-cover'));}
-function openSheet(i){
+function sourceLinks(container,sources){
+  const links=(sources||'').split('\n').map(s=>s.trim()).filter(safeSource);
+  if(!links.length)return;
+  const list=node('div',undefined,'source-links');
+  links.forEach((url,i)=>list.append(externalLink(url,'Fuente '+(i+1)+' · '+new URL(url).hostname)));
+  container.append(list);
+}
+function detailText(container,title,text,empty='Todavía no hay información guardada.'){
+  container.append(node('h3',title),node('p',text||empty,text?'long-text':'detail-empty'));
+}
+function openSheet(i,initialTab='overview'){
   const d=data[i],wrap=node('div',undefined,'sleeve'),art=node('div',undefined,'art'),info=node('div'),list=node('dl'),actions=node('div',undefined,'toolbar');missingCover(art);
   if(safeCover(d.c)){const img=new Image();img.referrerPolicy='no-referrer';img.alt='Portada de '+d.t;img.onerror=()=>missingCover(art);img.src=d.c;art.replaceChildren(img);}
   for(const [key,label] of [['f','Formato'],['s','Sello'],['e','Edición'],['y','Año original'],['p','País'],['g','Género'],['sub','Subgénero'],['h','Posesión']])if(d[key])list.append(node('dt',label),node('dd',d[key]));
-  info.append(node('h2',d.a),node('p',d.t,'album'),list);if(d.n)info.append(node('p',d.n,'notes'));
-  actions.append(button('Editar',()=>{$('sheet').close();openEdit(i);}),button('Cerrar',()=>$('sheet').close()));info.append(actions);
-  wrap.append(art,info);$('sheet-title').textContent=d.a+' · '+d.t;$('sheet-body').replaceChildren(wrap);$('sheet').showModal();
+  info.append(node('h2',d.a),node('p',d.t,'album'),list);wrap.append(art,info);
+  const content=node('div',undefined,'musical-content'),tablist=node('div',undefined,'sheet-tabs'),panels=node('div'),tabs=[];
+  tablist.setAttribute('role','tablist');tablist.setAttribute('aria-label','Contenido del álbum');
+  let selected=initialTab;
+  const activate=(key,focus=false)=>{selected=key;for(const tab of tabs){const active=tab.key===key;tab.button.setAttribute('aria-selected',String(active));tab.button.tabIndex=active?0:-1;tab.panel.hidden=!active;if(active&&focus)tab.button.focus();}};
+  for(const [key,label] of [['overview','Ficha'],['lineup','Alineación'],['tracks','Canciones y letras'],['comments','Comentarios']]){
+    const panel=node('section',undefined,'sheet-panel'),tab=button(label,()=>activate(key));panel.id='music-panel-'+key;tab.id='music-tab-'+key;tab.setAttribute('role','tab');tab.setAttribute('aria-controls',panel.id);panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',tab.id);panel.tabIndex=0;
+    tabs.push({key,button:tab,panel});tablist.append(tab);panels.append(panel);
+    if(key==='overview'){panel.append(wrap);}
+    if(key==='lineup'){
+      detailText(panel,'Músicos de esta grabación',d.lineup,'Añade los músicos y sus instrumentos. Comprueba los créditos de este álbum.');
+      detailText(panel,'Producción y estudio',d.production);sourceLinks(panel,d.creditsSources);
+    }
+    if(key==='tracks'){
+      if(d.tracksNote)panel.append(node('p',d.tracksNote,'detail-note'));
+      const tracks=parseAlbumTracks(d.albumTracks);
+      if(!tracks.length)panel.append(node('p','Añade las canciones desde «Editar contenido». Cada una puede tener enlaces, letra y un comentario.','detail-empty'));
+      const tracklist=node('ol',undefined,'album-tracks');
+      tracks.forEach((track,index)=>{
+        const item=node('li'),detail=node('details'),summary=node('summary',(index+1)+'. '+track.title),body=node('div',undefined,'track-body');detail.append(summary,body);
+        if(safeSource(track.sourceUrl))body.append(externalLink(track.sourceUrl,'Página de la canción'));
+        if(safeSource(track.lyricsUrl))body.append(externalLink(track.lyricsUrl,'Abrir letra en su fuente'));
+        detailText(body,'Letra guardada',track.lyrics,'No hay texto guardado. Puedes añadir una letra que tú aportes.');
+        if(track.meaning)detailText(body,'Comentario sobre la canción',track.meaning);
+        item.append(detail);tracklist.append(item);
+      });panel.append(tracklist);sourceLinks(panel,d.tracksSources);
+    }
+    if(key==='comments'){
+      detailText(panel,'Reseña del álbum',d.albumReview,'Añade una reseña sobre el sonido, el contexto y lo que representa este álbum.');
+      if(d.albumReviewBy)panel.append(node('p',d.albumReviewBy,'review-by'));sourceLinks(panel,d.albumReviewSources);
+      detailText(panel,'Mis notas personales',d.n,'Tus impresiones y recuerdos del disco aparecerán aquí.');
+    }
+  }
+  tablist.onkeydown=e=>{const current=tabs.findIndex(t=>t.button===e.target);if(current<0)return;let next=current;if(e.key==='ArrowRight')next=(current+1)%tabs.length;else if(e.key==='ArrowLeft')next=(current+tabs.length-1)%tabs.length;else if(e.key==='Home')next=0;else if(e.key==='End')next=tabs.length-1;else return;e.preventDefault();activate(tabs[next].key,true);};
+  actions.append(button('Editar datos',()=>{$('sheet').close();openEdit(i);}),button('Editar contenido',()=>{$('sheet').close();openMusicEditor(i,selected);}),button('Cerrar',()=>$('sheet').close()));
+  content.append(tablist,panels,actions);$('sheet-title').textContent=d.a+' · '+d.t;$('sheet-body').replaceChildren(content);activate(tabs.some(t=>t.key===initialTab)?initialTab:'overview');$('sheet').showModal();
 }
+let musicIndex=-1,musicOriginal=null,musicReturnTab='overview',trackDraft=[];
+function musicField(container,key,label,value,multiline=true,placeholder=''){
+  const wrapper=node('label',label),input=node(multiline?'textarea':'input');input.name=key;input.value=value||'';input.placeholder=placeholder;wrapper.append(input);container.append(wrapper);return input;
+}
+function renderTrackEditor(){
+  $('track-editor-list').replaceChildren();
+  trackDraft.forEach((track,index)=>{
+    const row=node('details',undefined,'track-editor'),summary=node('summary',(index+1)+'. '+(track.title||'Nueva canción'));row.open=index===trackDraft.length-1;
+    const fields=node('div',undefined,'track-edit-fields');row.append(summary,fields);
+    for(const [key,label,multiline] of [['title','Título',false],['sourceUrl','Página de la canción (HTTPS)',false],['lyricsUrl','Enlace a la letra (HTTPS)',false],['lyrics','Letra que aportas',true],['meaning','Comentario sobre la canción',true]]){
+      const wrapper=node('label',label),input=node(multiline?'textarea':'input');input.value=track[key]||'';if(key.endsWith('Url'))input.type='url';
+      input.oninput=()=>{track[key]=input.value;if(key==='title')summary.textContent=(index+1)+'. '+(input.value||'Nueva canción');};wrapper.append(input);fields.append(wrapper);
+    }
+    const controls=node('div',undefined,'track-edit-actions'),up=button('Subir',()=>{[trackDraft[index-1],trackDraft[index]]=[trackDraft[index],trackDraft[index-1]];renderTrackEditor();}),down=button('Bajar',()=>{[trackDraft[index+1],trackDraft[index]]=[trackDraft[index],trackDraft[index+1]];renderTrackEditor();});up.disabled=index===0;down.disabled=index===trackDraft.length-1;
+    controls.append(up,down,button('Quitar canción',()=>{trackDraft.splice(index,1);renderTrackEditor();}));fields.append(controls);$('track-editor-list').append(row);
+  });
+}
+function openMusicEditor(i,returnTab='overview'){
+  if(startupError){notice(startupError,true);return;}
+  musicIndex=i;musicOriginal=data[i];musicReturnTab=returnTab;trackDraft=parseAlbumTracks(musicOriginal.albumTracks);$('music-editor-title').textContent=musicOriginal.a+' · '+musicOriginal.t;$('music-status').textContent='';$('music-fields').replaceChildren();
+  for(const [legend,fields] of [
+    ['Alineación y créditos',[['lineup','Músicos e instrumentos',true,'Un músico por línea'],['production','Producción, estudio y créditos',true,'Solo datos que hayas comprobado'],['creditsSources','Fuentes de los créditos',true,'Un enlace HTTPS por línea']]],
+    ['Canciones y letras',[['tracksNote','Sobre este listado',true,'Por ejemplo: álbum original; bonus de esta edición pendientes de comprobar'],['tracksSources','Fuentes del listado',true,'Un enlace HTTPS por línea']]],
+    ['Comentarios',[['albumReview','Reseña del álbum',true,'Sonido, contexto, influencias y valoración'],['albumReviewBy','Autor o procedencia de la reseña',false,'Tu nombre o la procedencia del comentario'],['albumReviewSources','Fuentes de contexto',true,'Un enlace HTTPS por línea'],['n','Mis notas personales',true,'Tus recuerdos, impresiones y comentarios']]]
+  ]){
+    const section=node('fieldset'),heading=node('legend',legend);section.append(heading);fields.forEach(([key,label,multi,placeholder])=>musicField(section,key,label,musicOriginal[key],multi,placeholder));
+    if(legend==='Canciones y letras'){const list=node('div');list.id='track-editor-list';section.append(list,button('Añadir canción',()=>{trackDraft.push({title:'',sourceUrl:'',lyricsUrl:'',lyrics:'',meaning:''});renderTrackEditor();}));section.append(node('p','Añade textos propios o que tú aportes; puedes guardar un enlace cuando no tengas la letra.','detail-note'));}
+    $('music-fields').append(section);
+  }
+  renderTrackEditor();$('music-editor').showModal();
+}
+$('music-form').onsubmit=e=>{
+  e.preventDefault();if(data[musicIndex]!==musicOriginal){$('music-status').textContent='La ficha cambió. Cierra el editor y vuelve a abrirla antes de guardar.';return;}
+  try{
+    const tracks=trackDraft.filter(t=>Object.values(t).some(v=>v.trim())),record={...musicOriginal,...Object.fromEntries(new FormData(e.target)),albumTracks:tracks.length?JSON.stringify(tracks):''};
+    for(const k of MUSICAL_FIELDS)if(!record[k]&&!(k in musicOriginal))delete record[k];if(!record.n&&!('n' in musicOriginal))delete record.n;
+    validateMusicalDetails(record);const next=data.slice();next[musicIndex]=record;
+    if(persist(next)){cancelQueries();$('music-editor').close();allChanged();openSheet(musicIndex,musicReturnTab);notice('Contenido musical guardado. Se incluye en tu próximo respaldo.');}else $('music-status').textContent=$('notice').textContent;
+  }catch(error){$('music-status').textContent=error.message;}
+};
+$('music-cancel').onclick=()=>{$('music-editor').close();if(data[musicIndex]===musicOriginal)openSheet(musicIndex,musicReturnTab);};
+let pendingMusic=null;
+$('music-import').onclick=()=>$('music-file').click();
+$('music-file').onchange=async()=>{
+  try{const file=$('music-file').files[0];if(!file)return;const result=mergeMusicalDetails(data,JSON.parse(await file.text()));pendingMusic={base:data,result};
+    $('music-import-status').textContent=result.changedRecords+' discos con campos nuevos · '+result.addedFields+' campos. Se conservarán los datos existentes, las portadas y las notas personales.';
+    $('music-import-preview').replaceChildren();for(const [label,items] of [['Sin coincidencia',result.unmatched],['Coincidencia ambigua: no se aplicará',result.ambiguous]])for(const item of items)$('music-import-preview').append(node('p',label+': '+item));
+    if(result.skippedSections)$('music-import-preview').append(node('p',result.skippedSections+' apartados ya tenían contenido diferente y se conservarán completos.'));
+    result.records.forEach((d,i)=>{if(d!==data[i])$('music-import-preview').append(node('p',d.a+' · '+d.t));});
+    $('music-import-confirm').disabled=!result.changedRecords;$('music-import-dialog').showModal();
+  }catch(error){notice('No se importaron las fichas. '+error.message,true);}finally{$('music-file').value='';}
+};
+$('music-import-cancel').onclick=()=>{pendingMusic=null;$('music-import-dialog').close();};
+$('music-import-confirm').onclick=()=>{
+  if(!pendingMusic)return;if(data!==pendingMusic.base){$('music-import-status').textContent='La biblioteca cambió. Cierra esta ventana y vuelve a seleccionar el archivo.';return;}
+  const count=pendingMusic.result.changedRecords;if(persist(pendingMusic.result.records)){pendingMusic=null;cancelQueries();$('music-import-dialog').close();allChanged();notice('Fichas musicales completadas: '+count+' discos. Tus portadas y notas se conservaron.');}else $('music-import-status').textContent=$('notice').textContent;
+};
 function render(){
   renderChips();
   observer.disconnect();
@@ -332,7 +514,7 @@ function render(){
     info.append(heading,node('p',d.t,'album'),node('small',[d.f,d.e&&'Ed. '+d.e,d.s].filter(Boolean).join(' · '),'meta'),node('small',[d.g,d.sub,d.p,d.y&&'Original: '+d.y].filter(Boolean).join(' · '),'meta'),node('p',d.h==='Sí'?'✓ En colección':d.h||'Sin confirmar','ownership'));
     if(counts.get(albumKey(d))>1)info.append(node('small','Ediciones o registros relacionados','badge'));
     if(d.c)info.append(node('small',d.c.startsWith('data:')?'Foto guardada en el respaldo':'Portada de referencia','meta'));
-    const actions=node('div',undefined,'actions');actions.append(button('Ver / editar',()=>openEdit(i)),button('Consultar ficha',()=>lookupRecord(i)));card.append(actions);$('cards').append(card);
+    const actions=node('div',undefined,'actions');actions.append(button('Ficha musical',()=>openSheet(i)),button('Consultar datos',()=>lookupRecord(i)));card.append(actions);$('cards').append(card);
     if($('auto').checked&&!d.c){art.dataset.index=String(i);observer.observe(art);}
   }
 }
@@ -457,7 +639,7 @@ async function browseDiscography(artist,name,offset,generation){
     if(offset+100<(response?.['release-group-count']||0))$('lookup-results').append(button('Más álbumes',()=>browseDiscography(artist,name,offset+100,generation)));
   }catch(error){if(generation===queryGeneration)$('lookup-status').textContent=remoteError(error);}
 }
-window.addEventListener('storage',event=>{if(event.key===STORAGE_KEY){cancelQueries();$('auto').checked=false;for(const id of ['dlg','lookup','restore','sheet'])if($(id).open)$(id).close();notice('La biblioteca cambió en otra pestaña. Recarga esta página antes de editar para evitar perder cambios.',true);}});
+window.addEventListener('storage',event=>{if(event.key===STORAGE_KEY){cancelQueries();$('auto').checked=false;for(const id of ['dlg','lookup','restore','sheet','music-editor','music-import-dialog'])if($(id).open)$(id).close();notice('La biblioteca cambió en otra pestaña. Recarga esta página antes de editar para evitar perder cambios.',true);}});
 allChanged();if(startupError)notice(startupError,true);else if(!data.length)notice('Restaura tu respaldo para empezar. Los datos de otro navegador o dispositivo no aparecen automáticamente.');
 </script>
 </body></html>
